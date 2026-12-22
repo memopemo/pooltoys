@@ -6,13 +6,13 @@
   ],
   "key": {
     "#": {
-      "item": "minecraft:spruce_planks"
+      "item": "minecraft:jungle_planks"
     },
     "G": {
       "item": "minecraft:glass_pane"
     }
   },
   "result": {
-    "item": "pooltoys:tanuki_pooltoy"
+    "id": "pooltoys:gator_pooltoy"
   }
 }
