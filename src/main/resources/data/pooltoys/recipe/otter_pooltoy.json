@@ -6,13 +6,13 @@
   ],
   "key": {
     "#": {
-      "item": "minecraft:bamboo_planks"
+      "item": "minecraft:acacia_planks"
     },
     "G": {
       "item": "minecraft:glass_pane"
     }
   },
   "result": {
-    "item": "pooltoys:dragon_pooltoy"
+    "id": "pooltoys:otter_pooltoy"
   }
 }

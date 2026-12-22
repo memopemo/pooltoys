@@ -6,13 +6,13 @@
   ],
   "key": {
     "#": {
-      "item": "minecraft:acacia_planks"
+      "item": "minecraft:mangrove_planks"
     },
     "G": {
       "item": "minecraft:glass_pane"
     }
   },
   "result": {
-    "item": "pooltoys:otter_pooltoy"
+    "id": "pooltoys:raccoon_pooltoy"
   }
 }
